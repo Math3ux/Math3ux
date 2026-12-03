@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is Matheus. I'm a Quality Assurance professional and a future Developer from Brazil!</h2>
+<h2 align="left">Hi 👋! My name is Matheus. I'm a Quality Assurance professional from Brazil!</h2>
 
 ###
 
